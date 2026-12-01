@@ -1,0 +1,2 @@
+# gymapp
+Actividad individual: gimnasio
